@@ -35,6 +35,13 @@ export const layouts = {
     { Shape: Burst, color: PURPLE, x: '37%', y: '9%', size: 40, move: [0, 220], turn: 260, phone: { x: '6%', y: '9.5%' } },
     { Shape: Bolt, color: YELLOW, x: '96%', y: '86%', size: 62, move: [0, -320], turn: 40, phone: { x: '95%', y: '45%' } },
   ],
+  chiefGuest: [
+    { Shape: Rays, color: PALE_YELLOW, x: '50%', y: '58%', size: 1080, turn: 120 },
+    { Shape: Bulb, x: '15%', y: '34%', size: 100, move: [60, -220], turn: 40, phone: { x: '10%', y: '16%' } },
+    { Shape: Rocket, x: '85%', y: '62%', size: 104, move: [80, -420], turn: 20, phone: { x: '88%', y: '93%' }, phoneMove: [0, -60] },
+    { Shape: Burst, color: PURPLE, x: '80%', y: '24%', size: 44, move: [0, 200], turn: 240, phone: false },
+    { Shape: Dots, color: PALE_TEAL, x: '10%', y: '80%', size: 180, move: [0, -160], turn: 30 },
+  ],
   speakers: [
     { Shape: Rays, color: PALE_YELLOW, x: '0%', y: '62%', size: 620, turn: 110 },
     { Shape: Mic, color: ORANGE, x: '96%', y: '14%', size: 84, move: [-30, 150], turn: 50, phone: { x: '90%', y: '3%' } },

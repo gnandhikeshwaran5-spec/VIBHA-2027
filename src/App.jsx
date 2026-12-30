@@ -5,6 +5,7 @@ import SessionDialog from './components/SessionDialog/SessionDialog.jsx';
 import { highlights } from './data/sessions.js';
 import Hero from './sections/Hero/Hero.jsx';
 import Posters from './sections/Posters/Posters.jsx';
+import ChiefGuest from './sections/ChiefGuest/ChiefGuest.jsx';
 import Speakers from './sections/Speakers/Speakers.jsx';
 import Overview from './sections/Overview/Overview.jsx';
 import Highlights from './sections/Highlights/Highlights.jsx';
@@ -35,6 +36,7 @@ export default function App() {
       <main id="main">
         <Hero onOpenSession={setOpenSession} />
         <Posters />
+        <ChiefGuest />
         <div className="wrap">
           <Speakers />
           <Overview />
