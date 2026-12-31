@@ -14,6 +14,10 @@ function registrationLink({ url, button }) {
   return `mailto:${event.registrationEmail}?subject=${encodeURIComponent(`VIBHA 2027: ${button}`)}`;
 }
 
+/** Forms open in a new tab. An email link does not need one. */
+const newTab = ({ url }) =>
+  url || event.registrationUrl ? { target: '_blank', rel: 'noopener noreferrer' } : {};
+
 const hasForm = Boolean(event.registrationUrl) || registrationTypes.every(({ url }) => url);
 
 const tabs = registrationTypes.map((type) => ({
@@ -51,7 +55,7 @@ const tabs = registrationTypes.map((type) => ({
           </div>
         ))}
       </dl>
-      <a className="button" href={registrationLink(type)}>
+      <a className="button" href={registrationLink(type)} {...newTab(type)}>
         {type.button}
       </a>
     </>

@@ -45,6 +45,7 @@ export const registrationTypes = [
       ],
     },
     button: 'Register as a delegate',
+    url: 'https://forms.gle/YEufo5Bm9upYSWgXA',
   },
   {
     id: 'expo',
@@ -63,6 +64,7 @@ export const registrationTypes = [
       rows: day2.filter(({ venue }) => venue?.includes('Expo Arena')).map(withTime),
     },
     button: 'Register for the Expo',
+    url: 'https://forms.gle/k7gH8Ft1LWaAtDFx7',
   },
   {
     id: 'masterclass',
@@ -80,6 +82,7 @@ export const registrationTypes = [
       })),
     },
     button: 'Register for a masterclass',
+    url: 'https://forms.gle/cRwwCEdcmGjEdUGg7',
   },
   {
     id: 'sponsors',
@@ -97,6 +100,7 @@ export const registrationTypes = [
       rows: [...ofType('Corporate'), ...ofType('MoUs'), ...ofType('High Tea')].map(withTime),
     },
     button: 'Register as a sponsor',
+    url: 'https://forms.gle/zMLbfJHq3DawToAj6',
   },
   {
     id: 'partner',
@@ -114,5 +118,6 @@ export const registrationTypes = [
       rows: [...ofType('Incubator'), ...ofType('Corporate'), ...ofType('MoUs')].map(withTime),
     },
     button: 'Register as a partner',
+    url: 'https://forms.gle/FXxJhnWb4QTBJLLPA',
   },
 ];
