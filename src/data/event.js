@@ -16,5 +16,5 @@ export const heroFacts = [
     { value: '30+', label: 'Speakers' },
     { value: '500+', label: 'Delegates' },
   ],
-  [{ label: 'Startup Expo' }, { label: 'Hackathon finals' }, { label: 'Masterclass' }],
+  [{ label: 'Startup Expo' }, { label: 'Hackathon Finals' }, { label: 'Masterclass' }],
 ];

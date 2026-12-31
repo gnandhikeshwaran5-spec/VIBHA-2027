@@ -1,8 +1,9 @@
 import Decor from '../../components/Decor/Decor.jsx';
 import { flushSync } from 'react-dom';
-import { highlights, sessionText } from '../../data/sessions.js';
+import { highlights } from '../../data/sessions.js';
 import { useReveal } from '../../hooks/useReveal.js';
 import Art from '../../components/Art/Art.jsx';
+import SessionCopy from '../../components/SessionCopy/SessionCopy.jsx';
 import SwappingArt from './SwappingArt.jsx';
 import './Highlights.css';
 
@@ -15,17 +16,17 @@ export default function Highlights({ selectedId, onSelect }) {
   const select = (event, id) => {
     const button = event.currentTarget;
     const before = button.getBoundingClientRect().top;
-    flushSync(() => onSelect(id));
+    flushSync(() => onSelect(id === selectedId ? null : id));
     const moved = button.getBoundingClientRect().top - before;
     if (moved) window.scrollBy({ top: moved, behavior: 'instant' });
   };
 
   return (
     <section id="highlights" className="highlights section has-decor" ref={ref}>
-      <h2 className="section-title" data-reveal="up">Event highlights</h2>
+      <h2 className="section-title" data-reveal="up">Event Highlights</h2>
       <div className="showcase">
         <div className="showcase-photo" data-reveal="zoom">
-          <SwappingArt name={selected.art} />
+          <SwappingArt name={selected?.art} initialName={highlights[0].art} />
         </div>
         <div className="session-list">
           {highlights.map((session) => {
@@ -38,14 +39,17 @@ export default function Highlights({ selectedId, onSelect }) {
                   aria-controls={`highlight-${session.id}`}
                   onClick={(event) => select(event, session.id)}
                 >
-                  {session.title}
+                  {session.title}{' '}
+                  <time className="session-date" dateTime={`2027-01-${session.day}`}>
+                    — {session.day}th Jan 2027
+                  </time>
                 </button>
                 <div id={`highlight-${session.id}`} hidden={!isSelected}>
                   {/* Phone and tablet, where the large drawing is not shown */}
                   <div className="session-photo">
                     <Art name={session.art} wide />
                   </div>
-                  <p>{sessionText(session)}</p>
+                  <SessionCopy session={session} />
                 </div>
               </div>
             );

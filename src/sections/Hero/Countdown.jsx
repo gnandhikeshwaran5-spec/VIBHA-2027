@@ -14,8 +14,8 @@ export default function Countdown() {
   ];
 
   return (
-    <div className="countdown" role="timer" aria-label="Time until 28 January in India">
-      <span className="countdown-title">Countdown to VIBHA 2027</span>
+    <div className="countdown" role="timer" aria-label="Time until 28th January 2027 in India">
+      <span className="countdown-title">Countdown to VIBHA’27</span>
       {parts.map(([label, value]) => (
         <span key={label}>
           {/* A new key replays the roll-in each time the number changes */}

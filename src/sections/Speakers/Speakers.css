@@ -7,6 +7,29 @@
 .speakers-intro h2 span {
   color: var(--accent);
 }
+/* The people stand out: dark, with a soft marker line under them */
+.speakers-intro .speakers-lead {
+  max-width: 25ch;
+  margin-top: 1.6rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 1.75vw, 1.6rem);
+  font-weight: 600;
+  line-height: 1.55;
+  letter-spacing: -0.025em;
+}
+.speakers-lead strong {
+  color: var(--ink);
+  font-weight: 800;
+  background: linear-gradient(90deg, #f26a2159, #f4b32473) 0 92% / 100% 0.32em no-repeat;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+.speakers-lead em {
+  color: #c04a0c;
+  font-style: normal;
+  font-weight: 800;
+  white-space: nowrap;
+}
 
 /* ---------- The turning cards. animations/cylinder.js places everything ---------- */
 .speaker-stage {

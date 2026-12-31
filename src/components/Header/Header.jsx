@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import wordmark from '../../assets/images/logos/vibha-wordmark.png';
 import { navLinks } from '../../data/navigation.js';
 import { useActiveSection } from '../../hooks/useActiveSection.js';
 import './Header.css';
@@ -35,8 +36,8 @@ export default function Header() {
   return (
     <header className={isOpen ? 'site-header is-open' : 'site-header'} onBlur={closeWhenFocusLeaves}>
       <div className="header-bar">
-        <a href="#home" className="wordmark" aria-label="VIBHA 2027 home">
-          VIBHA’27
+        <a href="#home" className="wordmark" aria-label="VIBHA’27 home">
+          <img src={wordmark} alt="" width="804" height="136" />
         </a>
         <nav id="main-nav" className="main-nav" aria-label="Conclave">
           {navLinks.map(({ id, label }) => (

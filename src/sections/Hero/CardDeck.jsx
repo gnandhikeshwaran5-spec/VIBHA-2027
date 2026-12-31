@@ -4,7 +4,7 @@ import './CardDeck.css';
 /** The five session cards. useHeroAnimation moves them. */
 export default function CardDeck({ sessions, onOpenSession }) {
   return (
-    <div className="card-deck" role="group" aria-label="Explore the conclave programme">
+    <div className="card-deck" role="group" aria-label="Explore the Conclave programme">
       <div className="card-stage">
         {sessions.map((session, index) => (
           <button
@@ -17,7 +17,7 @@ export default function CardDeck({ sessions, onOpenSession }) {
           >
             <b className="card-title">{session.shortTitle ?? session.title}</b>
             <Art name={session.art} />
-            <span className="card-date">{session.day} Jan</span>
+            <span className="card-date">{session.day}th Jan 2027</span>
           </button>
         ))}
       </div>

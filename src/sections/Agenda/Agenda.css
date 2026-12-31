@@ -37,6 +37,14 @@
 .agenda-download {
   gap: 0.65rem;
   margin-top: 20px;
+  white-space: nowrap;
+}
+@media (max-width: 980px) {
+  .agenda-download {
+    gap: 0.5rem;
+    padding-inline: 18px;
+    font-size: 0.94rem;
+  }
 }
 .agenda-download svg {
   flex: none;

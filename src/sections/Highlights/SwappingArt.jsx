@@ -3,14 +3,17 @@ import Art from '../../components/Art/Art.jsx';
 
 const SWAP_TIME = 700; // ms, a little longer than the CSS transition
 
-/** Shows one drawing. When `name` changes, the new one swings in as the old one leaves. */
-export default function SwappingArt({ name }) {
+/**
+ * Shows one drawing. When `name` changes, the new one swings in as the old one leaves.
+ * Without a `name` the last drawing stays, at first `initialName`.
+ */
+export default function SwappingArt({ name, initialName }) {
   const nextKey = useRef(1);
-  const [drawings, setDrawings] = useState([{ key: 0, name, state: 'shown' }]);
+  const [drawings, setDrawings] = useState([{ key: 0, name: name ?? initialName, state: 'shown' }]);
   const latest = drawings[drawings.length - 1].name;
 
   useEffect(() => {
-    if (name === latest) return;
+    if (!name || name === latest) return;
     const key = nextKey.current;
     nextKey.current += 1;
     setDrawings((current) => [...current, { key, name, state: 'entering' }]);

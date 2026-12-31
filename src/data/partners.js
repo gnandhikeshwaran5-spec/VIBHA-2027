@@ -13,7 +13,7 @@ export const partners = [
 export const contactLinks = [
   {
     icon: 'location',
-    label: 'Campus location',
+    label: 'Campus Location',
     href: 'https://www.google.com/maps/search/?api=1&query=Velalar+College+of+Engineering+and+Technology+Maruthi+Nagar+Thindal+Erode+638012',
   },
   {

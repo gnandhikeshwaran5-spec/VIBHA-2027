@@ -10,12 +10,12 @@ export default function Footer() {
             <img src={vcetLogo} alt="" width="376" height="482" />
             VCET
           </a>
-          <p>VIBHA 2027 – A Startup Conclave</p>
+          <p>VIBHA’27 – A Startup Conclave</p>
         </div>
         <div className="footer-group footer-links">
           <a href="#agenda">Agenda</a>
           <a href="#registration">Registration</a>
-          <a href="#home">Back to top</a>
+          <a href="#home">Back to Top</a>
         </div>
       </div>
     </footer>

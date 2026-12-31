@@ -12,9 +12,9 @@ export const agendaDays = [
   {
     id: 'day-1',
     label: 'Day 1',
-    date: '28 January 2027',
+    date: '28th January 2027',
     dateTime: '2027-01-28',
-    summary: 'Masterclasses and hackathon finals. This is a tentative agenda.',
+    summary: 'Masterclasses and Hackathon Finals. This is a tentative agenda.',
     sessions: [
       {
         type: 'Masterclass 1',
@@ -27,8 +27,8 @@ export const agendaDays = [
         text: 'Speaker and venue to be announced.',
       },
       {
-        type: 'Pre-conclave activity',
-        title: 'Hackathon finals',
+        type: 'Pre-Conclave Activity',
+        title: 'Hackathon Finals',
         text: '30 teams from 10 colleges demonstrate the prototypes they have built.',
       },
     ],
@@ -36,9 +36,9 @@ export const agendaDays = [
   {
     id: 'day-2',
     label: 'Day 2',
-    date: '29 January 2027',
+    date: '29th January 2027',
     dateTime: '2027-01-29',
-    summary: 'The Entrepreneurship Summit, 9:00 AM to 7:00 PM. This is a tentative agenda.',
+    summary: 'The Entrepreneurship Conclave, 9:00 AM to 7:00 PM. This is a tentative agenda.',
     sessions: [
       {
         start: '9:00 AM',
@@ -137,7 +137,7 @@ export const agendaDays = [
         end: '7:00 PM',
         venue: 'VIP Lounge & Expo Arena',
         type: 'High Tea & Networking',
-        title: 'Beyond the Summit – Connect Today, Collaborate Tomorrow',
+        title: 'Beyond the Conclave – Connect Today, Collaborate Tomorrow',
         text: 'Informal networking for speakers, entrepreneurs, investors and delegates.',
       },
     ],

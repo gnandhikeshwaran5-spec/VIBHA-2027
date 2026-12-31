@@ -45,7 +45,7 @@
   padding: 0.43em 0;
   color: var(--text-muted);
   font-family: var(--font-display);
-  font-size: clamp(1.47rem, 2.25vw, 2.35rem);
+  font-size: clamp(1.47rem, 2.25vw, 2.05rem); /* the longest title and date fit on one line */
   font-weight: 800;
   line-height: 1.33;
   letter-spacing: -0.056em;
@@ -53,10 +53,15 @@
   transition: color 0.28s;
 }
 .session-list button:hover,
-.session-list button[aria-expanded='true'] {
+.session-list button[aria-expanded='true'],
+.session-list:not(:has([aria-expanded='true'])) button {
   color: var(--ink);
 }
-.session-list p {
+/* The date is part of the title and stays on one line */
+.session-date {
+  white-space: nowrap;
+}
+.session-list .session-copy {
   max-width: 39ch;
   margin-bottom: 1rem;
   animation: rise-in 0.42s var(--ease);
@@ -85,6 +90,10 @@
 @media (max-width: 730px) {
   .showcase {
     margin-top: 30px;
+  }
+  /* The longest title and its date fit on one line */
+  .session-list button {
+    font-size: clamp(0.98rem, 5.35vw, 1.47rem);
   }
 }
 @keyframes photo-unroll {

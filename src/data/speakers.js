@@ -6,14 +6,14 @@
 //
 // Until there is a `name`, the card shows `seat` and "To be announced".
 export const speakers = [
-  { seat: 'Keynote speaker', session: 'Keynote Session 1', day: 29 },
+  { seat: 'Keynote Speaker', session: 'Keynote Session 1', day: 29 },
   { seat: 'Investor', session: 'Investor Panel', day: 29 },
-  { seat: 'Startup founder', session: 'Founder Panel', day: 29 },
-  { seat: 'Founder in conversation', session: 'Fireside Chat 1', day: 29 },
-  { seat: 'Incubation mentor', session: 'Incubator Panel', day: 29 },
-  { seat: 'Keynote speaker', session: 'Keynote Session 2', day: 29 },
-  { seat: 'Industry expert', session: 'Corporate Panel', day: 29 },
-  { seat: 'Leader in conversation', session: 'Fireside Chat 2', day: 29 },
-  { seat: 'Product mentor', session: 'Masterclass 1', day: 28 },
-  { seat: 'Patent mentor', session: 'Masterclass 2', day: 28 },
+  { seat: 'Startup Founder', session: 'Founder Panel', day: 29 },
+  { seat: 'Founder in Conversation', session: 'Fireside Chat 1', day: 29 },
+  { seat: 'Incubation Mentor', session: 'Incubator Panel', day: 29 },
+  { seat: 'Keynote Speaker', session: 'Keynote Session 2', day: 29 },
+  { seat: 'Industry Expert', session: 'Corporate Panel', day: 29 },
+  { seat: 'Leader in Conversation', session: 'Fireside Chat 2', day: 29 },
+  { seat: 'Product Mentor', session: 'Masterclass 1', day: 28 },
+  { seat: 'Patent Mentor', session: 'Masterclass 2', day: 28 },
 ];

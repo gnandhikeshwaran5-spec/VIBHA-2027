@@ -14,7 +14,7 @@ export default function ChiefGuest() {
   return (
     <section id="chief-guest" className="chief-guest has-decor" ref={ref}>
       <h2 className="section-title" data-reveal="up">
-        Chief guest
+        Chief Guest
       </h2>
       {/* The frame and the photo move as one */}
       <div className="guest-frame scroll-grow" data-reveal="zoom">

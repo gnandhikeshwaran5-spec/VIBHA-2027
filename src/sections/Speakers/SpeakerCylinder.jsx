@@ -34,7 +34,7 @@ export default function SpeakerCylinder() {
             <p>{name ? role : 'To be announced'}</p>
             <p className="speaker-session">
               {session}
-              <span>{day} January</span>
+              <span>{day}th Jan 2027</span>
             </p>
           </div>
         </div>

@@ -11,7 +11,7 @@ import './Registration.css';
 function registrationLink({ url, button }) {
   const form = url || event.registrationUrl;
   if (form) return form;
-  return `mailto:${event.registrationEmail}?subject=${encodeURIComponent(`VIBHA 2027: ${button}`)}`;
+  return `mailto:${event.registrationEmail}?subject=${encodeURIComponent(`VIBHA’27: ${button}`)}`;
 }
 
 /** Forms open in a new tab. An email link does not need one. */
@@ -34,7 +34,7 @@ const tabs = registrationTypes.map((type) => ({
       <p>{type.text}</p>
       {type.benefits && (
         <>
-          <h4>What you get</h4>
+          <h4>Unlock Your Benefits</h4>
           <ul className="registration-benefits">
             {type.benefits.map((benefit) => (
               <li key={benefit}>{benefit}</li>
@@ -72,7 +72,8 @@ export default function Registration() {
         <div className="registration-intro" data-reveal="left" data-reveal-each>
           <h2 className="section-title">Registration</h2>
           <p>
-            Choose how you’d like to take part to see the date, what you get and how to register.
+            Choose your participation path and explore event details, exclusive benefits and
+            registration options.
             {!hasForm && ' Online forms will open soon. Until then, the button starts an email to VCET.'}
           </p>
           <RegistrationArt type={activeId} />

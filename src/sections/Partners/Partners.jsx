@@ -9,7 +9,7 @@ export default function Partners() {
 
   return (
     <section id="partners" className="partners has-decor" ref={ref}>
-      <h2 className="section-title" data-reveal="up">Organiser and partners</h2>
+      <h2 className="section-title" data-reveal="up">Organiser and Partners</h2>
       <div className="partner-list">
         {partners.map(({ role, name, logo, logoAlt, logoStyle }) => (
           <article key={name} data-reveal="up">

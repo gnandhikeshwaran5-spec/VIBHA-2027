@@ -10,13 +10,17 @@ export default function Hackathon() {
     <section id="hackathon" className="hackathon feature-panel has-decor" ref={ref} data-reveal="zoom">
       <Art name="teamTable" className="scroll-grow" data-reveal="left" />
       <div data-reveal="right" data-reveal-each>
-        <h2 className="section-title">Hackathon finals</h2>
+        <h2 className="section-title">Hackathon Finals</h2>
         <p>
-          30 teams from 10 colleges compete in the finals on 28 January 2027. Each team demonstrates
-          its prototype and how it could solve a real problem.
+          On 28th January 2027, 30 teams from 10 colleges will compete in the Hackathon Finals,
+          showcasing working prototypes, their functionality and real-world applications.
+        </p>
+        <p>
+          Each team demonstrates its prototype and highlights its potential to solve real-world
+          challenges.
         </p>
         <details>
-          <summary>How to take part</summary>
+          <summary>How to Take Part</summary>
           <p>
             The challenge brief, team size, submission deadline and entry link will be posted here
             when confirmed.

@@ -18,11 +18,12 @@
 .wordmark {
   display: flex;
   align-items: center;
-  font-family: var(--font-display);
-  font-size: 1.5rem;
-  font-weight: 800;
-  letter-spacing: -0.02em;
-  white-space: nowrap;
+  flex: none;
+  font-size: 1.5rem; /* sets the size of the logo */
+}
+.wordmark img {
+  width: auto;
+  height: 0.95em;
 }
 
 /* ---------- Menu links ---------- */

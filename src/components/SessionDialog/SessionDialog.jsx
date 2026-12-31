@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
-import { sessionText } from '../../data/sessions.js';
 import Art from '../Art/Art.jsx';
+import SessionCopy from '../SessionCopy/SessionCopy.jsx';
 import './SessionDialog.css';
 
 /** Popup shown when a hero card is clicked. */
@@ -24,7 +24,7 @@ export default function SessionDialog({ session, onClose, onViewDetails }) {
     if (isOutside) onClose();
   };
 
-  const link = session?.detailsLink ?? { href: '#highlights', label: 'All highlights' };
+  const link = session?.detailsLink ?? { href: '#highlights', label: 'All Highlights' };
 
   return (
     <dialog
@@ -41,7 +41,10 @@ export default function SessionDialog({ session, onClose, onViewDetails }) {
           </div>
           <div className="dialog-copy">
             <h2 id="dialog-title">{session.title}</h2>
-            <p>{sessionText(session)}</p>
+            <div className="dialog-text">
+              <p className="dialog-date">{session.day}th January 2027</p>
+              <SessionCopy session={session} />
+            </div>
             <a
               className="button"
               href={link.href}

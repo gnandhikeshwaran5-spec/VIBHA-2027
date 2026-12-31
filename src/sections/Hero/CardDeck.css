@@ -109,7 +109,7 @@
   }
   .card-title {
     padding: 2px 70px 12px 2px;
-    font-size: clamp(0.72rem, 3.7vw, 1.4rem);
+    font-size: clamp(0.66rem, 3.35vw, 1.3rem);
     line-height: 1.5;
     letter-spacing: -0.01em;
   }
@@ -120,14 +120,15 @@
     z-index: 2;
     display: inline-flex;
     align-items: center;
-    padding: 5px 11px;
+    padding: 5px clamp(7px, 2.2vw, 11px);
     border: 1px solid rgba(255, 255, 255, 0.2);
     border-radius: 999px;
     background: rgba(255, 255, 255, 0.12);
     font-family: var(--font-display);
-    font-size: 0.75rem;
+    font-size: clamp(0.64rem, 2.85vw, 0.75rem);
     font-weight: 700;
     letter-spacing: 0.02em;
+    white-space: nowrap;
   }
 }
 @media (max-width: 1023px) and (max-height: 560px) {

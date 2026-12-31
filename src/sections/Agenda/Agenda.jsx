@@ -29,7 +29,7 @@ export default function Agenda() {
             <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
               <path d="M12 4v11m-5-4.5 5 5 5-5M5 20h14" />
             </svg>
-            Download full agenda (PDF)
+            Download Full Agenda (PDF)
           </a>
         </div>
         <div className="agenda-viewport" ref={viewportRef} data-reveal="right">

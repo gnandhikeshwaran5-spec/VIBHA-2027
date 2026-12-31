@@ -22,10 +22,10 @@ export default function Hero({ onOpenSession }) {
             height="247"
             alt="VIBHA’27 Startup Conclave — Innovate today, Lead tomorrow"
           />
-          <h1 className="visually-hidden">VIBHA 2027 — A Startup Conclave</h1>
+          <h1 className="visually-hidden">VIBHA’27 — A Startup Conclave</h1>
           <p className="hero-where">
-            <time dateTime="2027-01-28">28</time> &amp;{' '}
-            <time dateTime="2027-01-29">29 January 2027</time>
+            <time dateTime="2027-01-28">28th</time> &amp;{' '}
+            <time dateTime="2027-01-29">29th January 2027</time>
             <br />
             VCET campus, Thindal, Erode
           </p>
@@ -37,10 +37,10 @@ export default function Hero({ onOpenSession }) {
             <Countdown />
             <div className="hero-links">
               <a href="#agenda" className="button">
-                View agenda
+                View Agenda
               </a>
               <a href="#overview" className="text-link">
-                About the conclave
+                About the Conclave
               </a>
             </div>
           </div>
