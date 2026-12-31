@@ -79,7 +79,7 @@ export const registrationTypes = [
         note: start ? [`${start} to ${end}`, venue].filter(Boolean).join(', ') : text,
       })),
     },
-    button: 'Register for a Masterclass',
+    button: 'Register for a masterclass',
   },
   {
     id: 'sponsors',
