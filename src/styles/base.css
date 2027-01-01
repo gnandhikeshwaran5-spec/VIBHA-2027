@@ -72,6 +72,16 @@ p + p {
   margin-top: 1em;
 }
 
+/* Raised without making the line taller */
+sup {
+  position: relative;
+  top: -0.45em;
+  font-size: 0.62em;
+  line-height: 0;
+  letter-spacing: 0;
+  vertical-align: baseline;
+}
+
 img {
   display: block;
   height: auto;

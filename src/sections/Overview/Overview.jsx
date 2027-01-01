@@ -15,9 +15,9 @@ export default function Overview() {
           and collaboration among students, aspiring entrepreneurs and emerging startups.
         </p>
         <p>
-          On 28th January, 30 teams representing 10 colleges will compete in the Hackathon Finals
+          On 28<sup>th</sup> January, 30 teams representing 10 colleges will compete in the Hackathon Finals
           complemented by two Masterclasses. The flagship Conclave hosted at the Kasturba Gandhi
-          Auditorium on 29th January will bring together founders, industry experts and investors
+          Auditorium on 29<sup>th</sup> January will bring together founders, industry experts and investors
           for insightful discussions, a Startup Expo and a Product Launch.
         </p>
         <div className="event-info">
@@ -26,8 +26,8 @@ export default function Overview() {
           </div>
           <div>
             <span>Event Dates</span>
-            <time dateTime="2027-01-28">28th</time> &amp;{' '}
-            <time dateTime="2027-01-29">29th January 2027</time>
+            <time dateTime="2027-01-28">28<sup>th</sup></time> &amp;{' '}
+            <time dateTime="2027-01-29">29<sup>th</sup> January 2027</time>
           </div>
         </div>
       </div>

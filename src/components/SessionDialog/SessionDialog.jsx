@@ -42,7 +42,7 @@ export default function SessionDialog({ session, onClose, onViewDetails }) {
           <div className="dialog-copy">
             <h2 id="dialog-title">{session.title}</h2>
             <div className="dialog-text">
-              <p className="dialog-date">{session.day}th January 2027</p>
+              <p className="dialog-date">{session.day}<sup>th</sup> January 2027</p>
               <SessionCopy session={session} />
             </div>
             <a

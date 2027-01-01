@@ -17,7 +17,11 @@ export default function CardDeck({ sessions, onOpenSession }) {
           >
             <b className="card-title">{session.shortTitle ?? session.title}</b>
             <Art name={session.art} />
-            <span className="card-date">{session.day}th Jan 2027</span>
+            <span className="card-date">
+              <span>
+                {session.day}<sup>th</sup> Jan 2027
+              </span>
+            </span>
           </button>
         ))}
       </div>

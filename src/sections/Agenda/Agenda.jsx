@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import Decor from '../../components/Decor/Decor.jsx';
+import DateText from '../../components/DateText/DateText.jsx';
 import { TabList } from '../../components/Tabs/Tabs.jsx';
 import { agendaDays, agendaPdf, openDay } from '../../data/agenda.js';
 import { usePinnedScroll } from '../../hooks/usePinnedScroll.js';
@@ -21,7 +22,7 @@ export default function Agenda() {
           <TabList label="Agenda" tabs={agendaDays} activeId={activeId} onChange={setActiveId} />
           <div className="agenda-day" key={activeId}>
             <h3>
-              <time dateTime={activeDay.dateTime}>{activeDay.date}</time>
+              <time dateTime={activeDay.dateTime}><DateText>{activeDay.date}</DateText></time>
             </h3>
             <p>{activeDay.summary}</p>
           </div>

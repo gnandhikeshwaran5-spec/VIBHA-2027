@@ -41,7 +41,7 @@ export default function Highlights({ selectedId, onSelect }) {
                 >
                   {session.title}{' '}
                   <time className="session-date" dateTime={`2027-01-${session.day}`}>
-                    — {session.day}th Jan 2027
+                    — {session.day}<sup>th</sup> Jan 2027
                   </time>
                 </button>
                 <div id={`highlight-${session.id}`} hidden={!isSelected}>

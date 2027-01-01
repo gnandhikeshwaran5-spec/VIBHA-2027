@@ -1,4 +1,5 @@
 import Decor from '../../components/Decor/Decor.jsx';
+import DateText from '../../components/DateText/DateText.jsx';
 import { useState } from 'react';
 import Tabs from '../../components/Tabs/Tabs.jsx';
 import { event } from '../../data/event.js';
@@ -27,7 +28,7 @@ const tabs = registrationTypes.map((type) => ({
     <>
       <p className="registration-date">
         <span className="visually-hidden">Event date: </span>
-        {type.date}
+        <DateText>{type.date}</DateText>
         {type.time && <span>{type.time}</span>}
       </p>
       <h3>{type.title}</h3>

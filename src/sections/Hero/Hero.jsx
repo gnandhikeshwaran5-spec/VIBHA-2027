@@ -24,8 +24,8 @@ export default function Hero({ onOpenSession }) {
           />
           <h1 className="visually-hidden">VIBHA’27 — A Startup Conclave</h1>
           <p className="hero-where">
-            <time dateTime="2027-01-28">28th</time> &amp;{' '}
-            <time dateTime="2027-01-29">29th January 2027</time>
+            <time dateTime="2027-01-28">28<sup>th</sup></time> &amp;{' '}
+            <time dateTime="2027-01-29">29<sup>th</sup> January 2027</time>
             <br />
             VCET campus, Thindal, Erode
           </p>

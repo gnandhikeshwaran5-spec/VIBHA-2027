@@ -12,7 +12,7 @@ export default function Hackathon() {
       <div data-reveal="right" data-reveal-each>
         <h2 className="section-title">Hackathon Finals</h2>
         <p>
-          On 28th January 2027, 30 teams from 10 colleges will compete in the Hackathon Finals,
+          On 28<sup>th</sup> January 2027, 30 teams from 10 colleges will compete in the Hackathon Finals,
           showcasing working prototypes, their functionality and real-world applications.
         </p>
         <p>
